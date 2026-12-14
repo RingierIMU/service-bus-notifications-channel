@@ -17,15 +17,15 @@
     "guzzlehttp/guzzle": "^7.15.2",
     "guzzlehttp/promises": "^2",
     "guzzlehttp/psr7": "^2.12.3",
-    "illuminate/notifications": "^11.0 || ^12.0 || ^13.0",
-    "illuminate/support": "^11.0 || ^12.0 || ^13.0",
+    "illuminate/notifications": "^12.0 || ^13.0",
+    "illuminate/support": "^12.0 || ^13.0",
     "ramsey/uuid": "^4.0"
   },
   "require-dev": {
     "aws/aws-sdk-php": "^3.0",
     "mockery/mockery": "^1.6",
     "nunomaduro/collision": "^8.0",
-    "orchestra/testbench": "^9.0 || ^10.0 || ^11.0",
+    "orchestra/testbench": "^10.0 || ^11.0",
     "pestphp/pest": "^4.0",
     "tightenco/tlint": "^9"
   },

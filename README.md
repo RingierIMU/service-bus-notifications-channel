@@ -9,15 +9,15 @@ sending notifications to the _RingierSA Service Bus_.
 
 ## Supported Versions
 
-| PHP | Laravel 11.x | Laravel 12.x | Laravel 13.x |
-|-----|:------------:|:------------:|:------------:|
-| 8.3 | Yes | Yes | Yes |
-| 8.4 | Yes | Yes | Yes |
+| PHP | Laravel 12.x | Laravel 13.x |
+|-----|:------------:|:------------:|
+| 8.3 | Yes | Yes |
+| 8.4 | Yes | Yes |
 
 ## Requirements
 
 - PHP 8.3 or higher
-- Laravel 11.x, 12.x, or 13.x
+- Laravel 12.x or 13.x
 
 ## Installation
 

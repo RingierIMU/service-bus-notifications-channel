@@ -17,7 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 - **BREAKING:** Minimum PHP version raised to 8.3
-- **BREAKING:** Minimum Laravel version raised to 11.0 (supports 11.x, 12.x, and 13.x)
+- **BREAKING:** Minimum Laravel version raised to 12.0 (supports 12.x and 13.x); Laravel 11 dropped because every 11.x release has unpatched security advisories
 - Migrated test suite from PHPUnit to Pest 4
 - Applied PHP 8.3 modernization via Rector (readonly properties, match expressions, named arguments)
 - Refactored `ServiceBusChannel` and `ServiceBusSQSChannel` to accept optional HTTP/SQS clients via constructor injection
@@ -28,7 +28,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Removed
 - Support for PHP < 8.3
-- Support for Laravel < 11.0
+- Support for Laravel < 12.0
 - Legacy `build.yml` GitHub Actions workflow
 - `helpers.php` test helper file (inlined into test files)
 - Legacy constraints on dev/optional deps: `nunomaduro/collision ^7.0`, `tightenco/tlint ^8`, `guzzlehttp/psr7 ^1` — all narrowed to the latest major.
